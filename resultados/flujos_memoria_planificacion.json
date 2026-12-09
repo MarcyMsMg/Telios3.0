@@ -1,0 +1,32 @@
+[
+  {
+    "flujo": "memoria_corto_plazo",
+    "ok": true,
+    "detalle": "estado=SEGUIMIENTO, turnos reinyectados=1, herramientas=['ClasificarPrioridadTool']",
+    "trace_id": "fb6c1d1c3a004825a54d9fbee6625d11"
+  },
+  {
+    "flujo": "guardar_a_pedido",
+    "ok": true,
+    "detalle": "estado=TICKET_GUARDADO, ticket consulta='Cliente recibe error 422 al anular una compra con OneClick.'",
+    "trace_id": "3454ecbd35d64e2d97c1e799da22e9d6"
+  },
+  {
+    "flujo": "memoria_largo_plazo",
+    "ok": true,
+    "detalle": "[CASO PREVIO: ticket_20261207_220157_760728] estado=BORRADOR_RESPUESTA prioridad=MEDIA (distancia 0.11) Consulta: Client",
+    "trace_id": "3454ecbd35d64e2d97c1e799da22e9d6"
+  },
+  {
+    "flujo": "retomar_sesion",
+    "ok": true,
+    "detalle": "turnos recuperados=3",
+    "trace_id": "3454ecbd35d64e2d97c1e799da22e9d6"
+  },
+  {
+    "flujo": "cola_priorizada",
+    "ok": true,
+    "detalle": "orden=['ALTA', 'MEDIA', 'MEDIA', 'BAJA'], estados=['RESPONDIDO_RAG', 'RESPONDIDO_RAG', 'ESCALADO_NIVEL_3', 'RESPONDIDO_RAG']",
+    "trace_id": "9522f5e38e4c4481bd70f9e71e28a398"
+  }
+]

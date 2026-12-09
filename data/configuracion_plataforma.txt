@@ -1,0 +1,1 @@
+Configuración de plataforma NubePyme: el cliente necesita ajustar los datos tributarios (razón social, RUT de empresa) tras un cambio societario. Solución: ingresar al panel de configuración de la cuenta, abrir la sección Datos tributarios, actualizar la razón social y el RUT de empresa y guardar los cambios.

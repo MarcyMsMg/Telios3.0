@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+chroma_db/
+cache/
+sesiones/
+tickets_output/
+.venv/
+venv/
+.env
+logs/*_2*.jsonl

@@ -1,0 +1,30 @@
+{
+  "manual_webpay.txt": {
+    "origen": "externa",
+    "proveedor": "Transbank (documentación simulada)"
+  },
+  "transbank_errores_webpay.txt": {
+    "origen": "externa",
+    "proveedor": "Transbank (documentación simulada)"
+  },
+  "webpay_transaccion_pendiente.txt": {
+    "origen": "externa",
+    "proveedor": "Transbank (documentación simulada)"
+  },
+  "oneclick_inscripcion.txt": {
+    "origen": "externa",
+    "proveedor": "Transbank (documentación simulada)"
+  },
+  "configuracion_plataforma.txt": {
+    "origen": "interna",
+    "proveedor": "NubePyme (procedimiento interno simulado)"
+  },
+  "nubepyme_folios_factura.txt": {
+    "origen": "interna",
+    "proveedor": "NubePyme (procedimiento interno simulado)"
+  },
+  "nubepyme_usuarios_permisos.txt": {
+    "origen": "interna",
+    "proveedor": "NubePyme (procedimiento interno simulado)"
+  }
+}

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1170" viewBox="0 0 1500 1170" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#C0392B"/></marker></defs>
+<rect width="1500" height="1170" fill="white"/>
+<text x="750.0" y="-6" text-anchor="middle" font-size="1"> </text>
+<rect x="300" y="112" width="460" height="200" rx="12" fill="#FDEDEC" fill-opacity="0.35" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="312" y="132" font-size="13" font-weight="bold" fill="#C0392B">Seguridad de entrada</text>
+<rect x="120" y="338" width="640" height="546" rx="12" fill="#D6EAF8" fill-opacity="0.35" stroke="#1B4F72" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="132" y="358" font-size="13" font-weight="bold" fill="#1B4F72">Orquestador AgenteTelios (agent/core.py)</text>
+<rect x="825" y="505" width="310" height="352" rx="12" fill="#F4ECF7" fill-opacity="0.35" stroke="#7D3C98" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="837" y="525" font-size="13" font-weight="bold" fill="#7D3C98">Herramientas: el modelo elige cuál usar</text>
+<rect x="1165" y="580" width="320" height="286" rx="12" fill="#E9F7EF" fill-opacity="0.35" stroke="#1E8449" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="1177" y="600" font-size="13" font-weight="bold" fill="#1E8449">Datos locales · sin APIs · costo por token $0</text>
+<rect x="140" y="1025" width="1050" height="124" rx="12" fill="#FEF5E7" fill-opacity="0.35" stroke="#B9770E" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="152" y="1045" font-size="13" font-weight="bold" fill="#B9770E">Observabilidad (agent/observer.py)</text>
+<polyline points="590,88 590,145" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#f)"/>
+<polyline points="590,209 590,232" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#f)"/>
+<polyline points="590,296 590,372" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#f)"/>
+<text x="600" y="324" font-size="11" font-style="italic" fill="#555">permitido</text>
+<polyline points="590,430 590,456" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#f)"/>
+<polyline points="590,520 590,552" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#f)"/>
+<text x="600" y="538" font-size="11" font-style="italic" fill="#555">sin acierto</text>
+<polyline points="590,630 590,662" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#f)"/>
+<polyline points="590,754 590,786" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#f)"/>
+<polyline points="590,862 590,920" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#f)"/>
+<polyline points="440,591 395,591" fill="none" stroke="#555" stroke-width="1.6" marker-start="url(#f)" marker-end="url(#f)"/>
+<polyline points="740,591 825,591" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#f)"/>
+<text x="748" y="580" font-size="11" font-style="italic" fill="#555">tool calling</text>
+<polyline points="1110,653 1190,653" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#f)"/>
+<polyline points="1110,733 1190,733" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#f)"/>
+<polyline points="1110,813 1190,813" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#f)"/>
+<polyline points="470,488 140,488 140,810 455,810" fill="none" stroke="#555" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#f)"/>
+<text x="146" y="475" font-size="11" font-style="italic" fill="#555">acierto: se reutiliza</text>
+<polyline points="470,264 70,264 70,1097 175,1097" fill="none" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#fr)"/>
+<text x="80" y="251" font-size="11" font-style="italic" fill="#C0392B">bloqueado: no llega al modelo</text>
+<polyline points="455,845 405,845 405,1065" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#f)"/>
+<text x="412" y="1005" font-size="11" font-style="italic" fill="#555">cada solicitud</text>
+<polyline points="435,1097 530,1097" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#f)"/>
+<polyline points="830,1097 925,1097" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="470" y="30" width="240" height="58" rx="9" fill="#F2F3F4" stroke="#566573" stroke-width="1.4"/>
+<text x="590.0" y="55.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">Técnico de soporte Nivel 2</text>
+<text x="590.0" y="70.5" text-anchor="middle" font-size="11" fill="#1C2833">CLI · app de escritorio · notebook</text>
+<rect x="470" y="145" width="240" height="64" rx="9" fill="#FDEDEC" stroke="#C0392B" stroke-width="1.4"/>
+<text x="590.0" y="166.0" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">1. Anonimizador</text>
+<text x="590.0" y="181.0" text-anchor="middle" font-size="11" fill="#1C2833">RUT, correo, teléfono, tarjeta, nombres</text>
+<text x="590.0" y="196.0" text-anchor="middle" font-size="11" fill="#1C2833">(Ley N° 21.719)</text>
+<rect x="470" y="232" width="240" height="64" rx="9" fill="#FDEDEC" stroke="#C0392B" stroke-width="1.4"/>
+<text x="590.0" y="253.0" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">2. Guardrail de entrada</text>
+<text x="590.0" y="268.0" text-anchor="middle" font-size="11" fill="#1C2833">prompt injection (OWASP LLM01)</text>
+<text x="590.0" y="283.0" text-anchor="middle" font-size="11" fill="#1C2833">consulta &gt; 1.000 car. (LLM10)</text>
+<rect x="470" y="372" width="240" height="58" rx="9" fill="#EAF2F8" stroke="#2E86C1" stroke-width="1.4"/>
+<text x="590.0" y="397.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">3. Memoria de corto plazo</text>
+<text x="590.0" y="412.5" text-anchor="middle" font-size="11" fill="#1C2833">últimos 5 turnos de la sesión</text>
+<rect x="470" y="456" width="240" height="64" rx="9" fill="#EAF2F8" stroke="#2E86C1" stroke-width="1.4"/>
+<text x="590.0" y="477.0" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">4. Caché de respuestas validadas</text>
+<text x="590.0" y="492.0" text-anchor="middle" font-size="11" fill="#1C2833">por cliente y versión de la base</text>
+<text x="590.0" y="507.0" text-anchor="middle" font-size="11" fill="#1C2833">vigencia 24 h</text>
+<rect x="440" y="552" width="300" height="78" rx="9" fill="#D6EAF8" stroke="#1B4F72" stroke-width="1.4"/>
+<text x="590.0" y="580.0" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">5. Ciclo ReAct (máx. 6 iteraciones)</text>
+<text x="590.0" y="595.0" text-anchor="middle" font-size="11" fill="#1C2833">llama3.2:3b con tool calling</text>
+<text x="590.0" y="610.0" text-anchor="middle" font-size="11" fill="#1C2833">razonar → actuar → observar</text>
+<rect x="165" y="552" width="230" height="78" rx="9" fill="#EAF2F8" stroke="#2E86C1" stroke-width="1.4"/>
+<text x="280.0" y="580.0" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">Supervisor del plan</text>
+<text x="280.0" y="595.0" text-anchor="middle" font-size="11" fill="#1C2833">exige los pasos obligatorios</text>
+<text x="280.0" y="610.0" text-anchor="middle" font-size="11" fill="#1C2833">de cada prioridad</text>
+<rect x="455" y="662" width="270" height="92" rx="9" fill="#EAF2F8" stroke="#2E86C1" stroke-width="1.4"/>
+<text x="590.0" y="689.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">6. Decisión según la evidencia</text>
+<text x="590.0" y="704.5" text-anchor="middle" font-size="11" fill="#1C2833">documento aceptado → responder</text>
+<text x="590.0" y="719.5" text-anchor="middle" font-size="11" fill="#1C2833">zona gris → REVISIÓN HUMANA</text>
+<text x="590.0" y="734.5" text-anchor="middle" font-size="11" fill="#1C2833">sin información → escalar / pedir datos</text>
+<rect x="455" y="786" width="270" height="76" rx="9" fill="#FDEDEC" stroke="#C0392B" stroke-width="1.4"/>
+<text x="590.0" y="813.0" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">7. Validación de la salida</text>
+<text x="590.0" y="828.0" text-anchor="middle" font-size="11" fill="#1C2833">rechazo o vacío → REVISIÓN HUMANA</text>
+<text x="590.0" y="843.0" text-anchor="middle" font-size="11" fill="#1C2833">datos personales · fuentes inventadas</text>
+<rect x="470" y="920" width="240" height="58" rx="9" fill="#F2F3F4" stroke="#566573" stroke-width="1.4"/>
+<text x="590.0" y="945.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">Borrador para el técnico</text>
+<text x="590.0" y="960.5" text-anchor="middle" font-size="11" fill="#1C2833">él revisa, decide y responde</text>
+<rect x="850" y="545" width="260" height="56" rx="9" fill="#F4ECF7" stroke="#7D3C98" stroke-width="1.4"/>
+<text x="980.0" y="569.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">ClasificarPrioridadTool</text>
+<text x="980.0" y="584.5" text-anchor="middle" font-size="11" fill="#1C2833">razonamiento: ALTA / MEDIA / BAJA + plan</text>
+<rect x="850" y="625" width="260" height="56" rx="9" fill="#F4ECF7" stroke="#7D3C98" stroke-width="1.4"/>
+<text x="980.0" y="649.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">RAGQueryTool</text>
+<text x="980.0" y="664.5" text-anchor="middle" font-size="11" fill="#1C2833">consulta: base de conocimiento</text>
+<rect x="850" y="705" width="260" height="56" rx="9" fill="#F4ECF7" stroke="#7D3C98" stroke-width="1.4"/>
+<text x="980.0" y="729.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">BuscarCasosPreviosTool</text>
+<text x="980.0" y="744.5" text-anchor="middle" font-size="11" fill="#1C2833">consulta: casos ya atendidos</text>
+<rect x="850" y="785" width="260" height="56" rx="9" fill="#F4ECF7" stroke="#7D3C98" stroke-width="1.4"/>
+<text x="980.0" y="809.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">TicketWriterTool</text>
+<text x="980.0" y="824.5" text-anchor="middle" font-size="11" fill="#1C2833">escritura: registra el ticket</text>
+<path d="M1190,626 a135.0,9 0 0,0 270,0 a135.0,9 0 0,0 -270,0 v54 a135.0,9 0 0,0 270,0 v-54" fill="#E9F7EF" stroke="#1E8449" stroke-width="1.4"/>
+<text x="1325.0" y="646.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">Base de conocimiento (ChromaDB)</text>
+<text x="1325.0" y="661.5" text-anchor="middle" font-size="11" fill="#1C2833">7 documentos · nomic-embed-text</text>
+<text x="1325.0" y="676.5" text-anchor="middle" font-size="11" fill="#1C2833">externos Transbank / internos NubePyme</text>
+<path d="M1190,709 a135.0,9 0 0,0 270,0 a135.0,9 0 0,0 -270,0 v48 a135.0,9 0 0,0 270,0 v-48" fill="#E9F7EF" stroke="#1E8449" stroke-width="1.4"/>
+<text x="1325.0" y="734.0" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">Memoria de largo plazo (ChromaDB)</text>
+<text x="1325.0" y="749.0" text-anchor="middle" font-size="11" fill="#1C2833">casos atendidos anteriormente</text>
+<path d="M1190,789 a135.0,9 0 0,0 270,0 a135.0,9 0 0,0 -270,0 v48 a135.0,9 0 0,0 270,0 v-48" fill="#E9F7EF" stroke="#1E8449" stroke-width="1.4"/>
+<text x="1325.0" y="814.0" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">Tickets (JSON)</text>
+<text x="1325.0" y="829.0" text-anchor="middle" font-size="11" fill="#1C2833">también se indexan en la memoria</text>
+<rect x="175" y="1065" width="260" height="64" rx="9" fill="#FEF5E7" stroke="#B9770E" stroke-width="1.4"/>
+<text x="305.0" y="1093.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">Logs JSONL sin datos personales</text>
+<text x="305.0" y="1108.5" text-anchor="middle" font-size="11" fill="#1C2833">session → trace → spans</text>
+<rect x="530" y="1065" width="300" height="64" rx="9" fill="#FEF5E7" stroke="#B9770E" stroke-width="1.4"/>
+<text x="680.0" y="1093.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">Evaluación</text>
+<text x="680.0" y="1108.5" text-anchor="middle" font-size="11" fill="#1C2833">4 dimensiones · errores · consistencia</text>
+<rect x="925" y="1065" width="230" height="64" rx="9" fill="#FEF5E7" stroke="#B9770E" stroke-width="1.4"/>
+<text x="1040.0" y="1093.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1C2833">Dashboard Streamlit</text>
+<text x="1040.0" y="1108.5" text-anchor="middle" font-size="11" fill="#1C2833">métricas y explorador de trazas</text>
+<text x="1480" y="1160" text-anchor="end" font-size="10" fill="#7F8C8D">Telios v3.0 · EFT ISY0101</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphZmUzMWQxNy05Yzg4LTQ2MzAtYmY4OS04NjQyZWRhMzZhM2UAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaC6M3mpLdXbwIs6ATc/n1WEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplMWY2MWIzMy1iMDUxLTRjYWMtOTcwNy0zOGYyMDUwYWY3ZTBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoWNUrJMHai67Jm2leUM3ZgAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggKEjorzJ91PCaIDRnSvx8IIwt9NP3vDau3J91ckVR7kWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaG0q9EalFzwBtvBDGwLLrrAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHBScocedvRZaBmCd0Qej0ewQ7CvuF3fR4izdI4gP4qYZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTI3Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmFmZTMxZDE3LTljODgtNDYzMC1iZjg5LTg2NDJlZGEzNmEzZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjlmMzdlOTg3LTIzYzgtNDJjOC1iYTA2LTM0MTUxMWFjZTBkY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAoSOivMn3U8JogNGdK/HwgjC300/e8Nq7cn3VyRVHuRaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg13XCPGIhxKsKPP5kxxq/CReh6oT5lAew6eg31z85D+KiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggwL7TIKtTJL4kfX9Yzre/dLxEodfk3YvFU9MH+2jutop0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQItwl+0CVkEORklnh9vThXVdYJB0NmKLdQJQS0gA2XUP7Wuk0CH2NiZu7Lp+BIJLUZDEBpOTijJkig9UKKREkcc=</c2pa:manifest></metadata></svg>

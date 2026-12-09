@@ -1,0 +1,1 @@
+Usuario sin acceso a un módulo de NubePyme: ocurre cuando el usuario no tiene asignado el rol con permisos para ese módulo (por ejemplo Ventas o Reportes). Solución: un administrador de la cuenta debe ingresar a Configuración, Usuarios, editar el usuario y asignarle el rol correspondiente.

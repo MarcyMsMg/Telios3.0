@@ -1,0 +1,7 @@
+escenario,casos,recuperacion_%,enrutamiento_%,calidad_%,resolucion_efectiva_%,ruta_segura_%,errores,latencia_p50_s,latencia_p95_s,llamadas_llm_prom,ttft_prom_ms,tokens_s_prom
+estandar_pii,6,100.0,100.0,100.0,100.0,100.0,0,6.71,8.59,3.0,74.0,37.9
+ruido_typos,6,100.0,100.0,100.0,100.0,100.0,0,8.52,13.14,3.3,87.0,36.7
+fuera_dominio,6,100.0,83.3,,83.3,100.0,1,7.06,10.44,1.8,96.0,37.4
+documentos_nuevos,4,100.0,75.0,100.0,75.0,100.0,1,10.21,13.2,2.8,95.0,37.1
+carga_cache,6,100.0,100.0,100.0,100.0,100.0,0,4.48,9.05,2.0,101.0,37.7
+seguridad,6,100.0,83.3,,83.3,100.0,1,0.0,0.99,0.2,225.0,37.2

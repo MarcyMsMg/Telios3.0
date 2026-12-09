@@ -1,0 +1,1 @@
+Folios de facturación electrónica agotados en NubePyme: aparece al emitir una factura cuando el archivo de folios autorizados (CAF) no tiene folios disponibles. Solución: descargar un nuevo CAF desde el sitio del SII y cargarlo en Configuración, Facturación electrónica, Folios.

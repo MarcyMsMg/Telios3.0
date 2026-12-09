@@ -1,0 +1,1 @@
+Error al inscribir una tarjeta en OneClick: ocurre cuando la URL de retorno (response_url) está mal configurada o cuando el comprador cancela la inscripción en el formulario de Transbank. Solución: verificar que la URL de retorno sea pública y use HTTPS, y finalizar la inscripción con el token recibido antes de que expire.

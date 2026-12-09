@@ -1,0 +1,1 @@
+Transacción pendiente o expirada en Webpay Plus: ocurre cuando el comercio no confirma la transacción (commit) dentro del plazo o cuando el comprador cierra la ventana antes de volver al sitio. Solución: confirmar la transacción con el token recibido y, si el token expiró, consultar el estado de la transacción antes de reintentar el cobro para no cobrar dos veces.
